@@ -1,4 +1,8 @@
 .env
 credentials.json
+mcp-google-calendar-token.json
 __pycache__/
 .venv/
+.gemini/
+package-lock.json
+client_secret_2_160944825410-85kikm28q4bm01k3ost4ktgkdlhqjjho.apps.googleusercontent.com.json
